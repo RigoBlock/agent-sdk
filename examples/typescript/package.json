@@ -1,0 +1,19 @@
+{
+  "name": "rigoblock-agent-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "quote": "npx tsx index.ts quote",
+    "chat": "npx tsx index.ts chat"
+  },
+  "dependencies": {
+    "@x402/core": "^0.0.1",
+    "@x402/evm": "^0.0.1",
+    "viem": "^2.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
